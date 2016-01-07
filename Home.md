@@ -16,7 +16,7 @@ The game will be primarily single player (with the possibility of multiplayer de
 A daily journal which describes what is done on a given day: what has been added, what was changed, and any major improvements we may need.
 
 
-[Design Draft]: (https://docs.google.com/document/d/1GEumJr1jBjDaQzey5hfFB5Lhtx112D1-5E3r9V01pTU/edit?usp=sharing)
+[Design Draft] (https://docs.google.com/document/d/1GEumJr1jBjDaQzey5hfFB5Lhtx112D1-5E3r9V01pTU/edit?usp=sharing):
 A rough document which follows the agile software development life cycle. The document serves as a short-cut for noting information and design by all members of the team without needing to access/edit the formal Design Document.
 
 
