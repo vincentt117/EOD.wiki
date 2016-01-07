@@ -3,6 +3,7 @@
 + Project conception with basic discussion of design 
 + IDE selected: Android Studios
 
+
 2016 - 01 - 06
 + Team begins to learn Android Studios
 + Documentation begins and will be maintained onward
